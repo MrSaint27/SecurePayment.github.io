@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure Payment</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script 
+    src="https://www.paypal.com/sdk/js?client-id=BAA9SmDEnsUB0AduOVqpKJYtZ6u3JVz6VvGiNeUsxZJXUyOTRaC4aSJzHsng6QJch_gX9QRYv6FKRQv3RQ&components=hosted-buttons&disable-funding=venmo&currency=GBP">
+  </script>
+</head>
+<body>
+  <main class="page-wrapper">
+    <section class="payment-card" aria-label="Payment checkout">
+      <h1 class="card-title">Secure Payment</h1>
+
+      <div id="loading-state" class="status-message" role="status">
+        <span class="spinner" aria-hidden="true"></span>
+        <span>Loading payment options…</span>
+      </div>
+
+      <div id="error-state" class="status-message error hidden" role="alert">
+        Unable to load payment options. Please refresh the page or check your connection.
+      </div>
+
+      <div id="paypal-container-PB3YR9C5ZJR7S" class="paypal-container"></div>
+
+      <footer class="trust-badges" aria-label="Security assurances">
+        <div class="badge">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          <span>SSL Encrypted</span>
+        </div>
+        <div class="badge">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          <span>Processed by PayPal</span>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
